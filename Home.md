@@ -1,4 +1,4 @@
-Nuit - 1 - 3:00 AM
+![](https://pbs.twimg.com/media/DHonwwZWsAAbedn.jpg)Nuit - 1 - 3:00 AM
 
 
 Alors voici mon histoire. Tout commence lors d'une nuit sombre, entoure de mystère cramoisie par les ombres. Le segfaults pleuvent. Le mec dernier moi assassiné les codes tel jack, avec son clavier pour couteau. Que Norminet nous garde. Mais passons, l'heure est a la norminette. Que Dieu nous garde face à cette garce. Ses coups sont précis et incohérents, ses choix sont innaplables et redoutes. 
