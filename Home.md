@@ -34,3 +34,8 @@ Les tentions montes au sein du groupe. Bite.
 Nuit - 1 - 3:53 AM
 
 C'est l'heure de la branlette general. 
+
+
+Nuit - 2 - 9:00 PM
+
+Le Polonais resiste toujours,nous savons comment il procède, mais pas comment il réussit. En outre la norminette a été vaincue, seul ses succursale dans les terres du .h ainsi que dans le domaine de la declaration nous narguent pour le moment. Une expedition punitive dans la nuit devrait régler le problème.  
