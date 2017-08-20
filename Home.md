@@ -1,0 +1,6 @@
+Nuit - 1 - 3:00 AM
+
+
+Alors voici mon histoire. Tout commence lors d'une nuit sombre, entoure de mystère cramoisie par les ombres. Le segfaults pleuvent. Le mec dernier moi assassiné les codes tel jack, avec son clavier pour couteau. Que Norminet nous garde. Mais passons, l'heure est a la norminette. Que Dieu nous garde face à cette garce. Ses coups sont précis et incohérents, ses choix sont innaplables et redoutes. 
+
+Nous apprenons actuellement le polonais. Leurs Maths sont durs et spécifique a un pays sans intérêt, tout est con dans ce mode de calcul, si seulement un autre pays avait put l'inventer. Mais soite. Nous ferons avec. La stack ce  remplie mais la sortie s'embrouille sous les coups de sa soeur opérante. Espérons que notre Mac arrive a bon port. Les parentheses sont les sirènes de ces eaux.
