@@ -13,3 +13,10 @@ Le parting est prêt, le con oui devait le preparer a decider d'apprendre le pol
 Nuit - 1 - 3:11 AM
 
 Pause clope, faut pas rigoler. Seul 1 personne me suit. Laissons les autres a leur sort ! ![](https://emojipedia-us.s3.amazonaws.com/thumbs/120/apple/96/smoking-symbol_1f6ac.png)
+
+
+Nuit - 1 - 3:24 AM
+
+Les gens me juge pour ma ténacité face a l'adversité, mais n'oubliez pas, on m'appelle l'OVNI.
+![](https://files.slack.com/files-pri/T1LH76ASC-F6RSTPLHL/photo_on_8-20-17_at_3.25_am.jpg)
+
