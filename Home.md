@@ -29,3 +29,8 @@ L'horreur fait place au désarrois. Le polonais s'agrippe a son return (0); et r
 Nuit - 1 - 3:46 AM 
 
 Les tentions montes au sein du groupe. Bite.
+
+
+Nuit - 1 - 3:53 AM
+
+C'est l'heure de la branlette general. 
