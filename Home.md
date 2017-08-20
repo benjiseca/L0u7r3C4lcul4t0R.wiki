@@ -8,3 +8,8 @@ Nous apprenons actuellement le polonais. Leurs Maths sont durs et spécifique a 
 Nuit - 1 - 3:10 AM
 
 Le parting est prêt, le con oui devait le preparer a decider d'apprendre le polonais maintenant. Si seulement il pouvait ce jeter a l'autre. Sinon y a un chocobo sauvage qui vient de ce casser la gueule a ma gauche.  
+
+
+Nuit - 1 - 3:11 AM
+
+Pause clope, faut pas rigoler. Seul 1 personne me suit. Laissons les autres a leur sort ! ![](https://emojipedia-us.s3.amazonaws.com/thumbs/120/apple/96/smoking-symbol_1f6ac.png)
