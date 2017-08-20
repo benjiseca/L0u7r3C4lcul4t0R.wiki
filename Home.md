@@ -18,5 +18,5 @@ Pause clope, faut pas rigoler. Seul 1 personne me suit. Laissons les autres a le
 Nuit - 1 - 3:24 AM
 
 Les gens me juge pour ma ténacité face a l'adversité, mais n'oubliez pas, on m'appelle l'OVNI.
-![](https://files.slack.com/files-pri/T1LH76ASC-F6RSTPLHL/photo_on_8-20-17_at_3.25_am.jpg)
+![](https://cdn.discordapp.com/attachments/165140431519219712/348639635888406529/Photo_on_8-20-17_at_3.25_AM.jpg)
 
