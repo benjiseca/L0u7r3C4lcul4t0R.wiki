@@ -20,3 +20,7 @@ Nuit - 1 - 3:24 AM
 Les gens me juge pour ma ténacité face a l'adversité, mais n'oubliez pas, on m'appelle l'OVNI.
 ![](https://cdn.discordapp.com/attachments/165140431519219712/348639635888406529/Photo_on_8-20-17_at_3.25_AM.jpg)
 
+
+Nuit - 1 - 3:30 AM
+
+L'horreur fait place au désarrois. Le polonais s'agrippe a son return (0); et refuse de nous donner des infos. Chocobo et PartingMan commences la torture, mais il tient bon. Suis je le seul a pouvoir de la compassion pour ce pauvre Polonais. Don't give a fuck with me. Je hais le polonais plus sur tout autre dans cette ranger. Seul coco peut rivaliser. Jack le segfaulteur (Le mec derriere moi) s'acharne sur ses victime "ft_calc_polonais.c" et sa petite soeur "ft_calc_polonais.h". Que Dieu les gardes de son courroux, seul lui peut encore les sauves. Mais nous, qui peut nous sauver ?  
